@@ -13,15 +13,6 @@ Analista de Dados com foco em transformar dados brutos em informação clara, ac
 
 ---
 
-## Ferramentas e Tecnologias
-- Power BI (DAX, Power Query)
-- Python (pandas, automação, ETL)
-- SQL
-- Excel avançado
-- Git e GitHub
-
----
-
 ## Portfólio
 Dashboards e projetos práticos desenvolvidos em Power BI:  
 🔗 https://app.powerbi.com/view?r=eyJrIjoiNDE3MTgxZWUtNjg4OS00YzIyLTg2YWItYThhZDJhMmU0YzI2IiwidCI6IjJjODJiN2NjLWNiZTctNDIyMy04MGUwLTI2ZGRjN2U3YmRjMiJ9
